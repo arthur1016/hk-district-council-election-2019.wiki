@@ -1,5 +1,8 @@
 2019年區議會一般選舉 - 反自動當選運動 https://www.facebook.com/%E5%8F%8D%E8%87%AA%E5%8B%95%E7%95%B6%E9%81%B8%E9%81%8B%E5%8B%95-2510455555631639/?ref=page_internal
 
+2019區議會積極考慮參選名單
+https://docs.google.com/spreadsheets/d/1ZYyCwTT7Yyx5wDpiB8eZVadha1e4f_Tsb_jddT42YPQ/edit#gid=1553970277
+
 **目標**
 1. 希望儘快找到人鋪滿全部選區
 1. 找義工儘快開始地區工作，可增加區議會的勝算。
